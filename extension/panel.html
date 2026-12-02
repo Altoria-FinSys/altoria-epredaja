@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="hr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altoria ePredaja</title>
+<link rel="stylesheet" href="panel.css">
+<script type="module" src="panel.js"></script>
+</head>
+<body class="efiling">
+<header class="efiling__header">
+  <img class="efiling__mark" src="icons/altoria-48.png" width="36" height="36" alt="">
+  <div class="efiling__identity"><span class="efiling__brand">Altoria</span><span class="efiling__product">ePredaja</span></div>
+  <details class="efiling__settings">
+    <summary aria-label="Postavke izgleda" title="Postavke izgleda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 3-.7 2-1.6.9-2.1-.4-2 3.5L4 10.6v1.8L2.6 14l2 3.5 2.1-.4 1.6.9.7 2h4l.7-2 1.6-.9 2.1.4 2-3.5-1.4-1.6v-1.8L19.4 9l-2-3.5-2.1.4-1.6-.9-.7-2Z"/><circle cx="11" cy="11.5" r="3"/></svg></summary>
+    <div class="efiling__settings-menu"><label for="theme">Izgled</label>
+      <select id="theme"><option value="light">Svijetli</option><option value="wealth">Svijetlozeleni</option><option value="office">Tamnozeleni</option><option value="dark">Tamni</option></select>
+    </div>
+  </details>
+</header>
+<main>
+  <h1>Predaja bez prepisivanja.</h1>
+  <ol class="efiling__journey" aria-label="Koraci predaje">
+    <li><span>1</span>Priprema</li><li><span>2</span>ePorezna</li><li><span>3</span>Potvrda</li>
+  </ol>
+  <p id="notice" class="efiling__notice" role="status" aria-live="polite">Otvorite Altoriju i odaberite prijavu.</p>
+  <section aria-labelledby="prepare-title">
+    <div class="efiling__step"><span aria-hidden="true">01</span><h2 id="prepare-title">Pripremite obrazac</h2></div>
+    <details id="preparation-controls" class="efiling__preparation" open>
+      <summary>Promijeni prijavu <span aria-hidden="true">⌄</span></summary>
+    <button type="button" id="read-altoria" class="efiling__secondary efiling__with-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 11-1l3 3M4 15l3 3a7 7 0 0 0 11-1"/></svg>Učitaj prijave iz Altorije</button>
+    <form id="prepare-form">
+      <label for="filing">Prijava i razdoblje</label>
+      <select id="filing" required disabled><option value="">Najprije učitajte prijave</option></select>
+      <label for="oib">Potvrdite OIB tvrtke</label>
+      <input id="oib" name="oib" inputmode="numeric" autocomplete="off" pattern="[0-9]{11}" minlength="11" maxlength="11" required>
+      <button id="prepare" type="submit" disabled>Pripremi XML <span aria-hidden="true">→</span></button>
+    </form>
+    </details>
+    <div id="prepared" class="efiling__prepared" hidden>
+      <p class="efiling__state">✓ Izvorni XML provjeren</p>
+      <h3 id="company"></h3><p id="prepared-label"></p>
+      <button type="button" id="download" class="efiling__secondary efiling__with-icon" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>Preuzmi XML</button>
+      <details class="efiling__supplement"><summary>Podaci i otisak datoteke</summary><dl><dt>OIB</dt><dd id="prepared-oib"></dd><dt>Otisak datoteke</dt><dd id="hash"></dd></dl></details>
+    </div>
+  </section>
+  <section aria-labelledby="portal-title">
+    <div class="efiling__step"><span aria-hidden="true">02</span><h2 id="portal-title">Prenesite u ePoreznu</h2></div>
+    <button type="button" id="open-eporezna" class="efiling__quiet">Otvori ePoreznu <span aria-hidden="true">↗</span></button>
+    <button type="button" id="transfer" class="efiling__transfer">Prenesi XML <span aria-hidden="true">→</span></button>
+    <p class="efiling__hint">Na portalu otvorite odgovarajući PDV ili PDV-S. Dodatak unosi datoteku; vi provjeravate i potpisujete.</p>
+    <details class="efiling__supplement">
+      <summary>Provjera postojećih predaja</summary>
+      <button type="button" id="observe" class="efiling__secondary">Provjeri status na portalu</button>
+      <p class="efiling__hint">Uvid ostaje u ovom pregledniku, jednom u 24 sata po tvrtki i korisniku.</p>
+      <div id="observation" hidden>
+        <p id="checked-at" class="efiling__state"></p><p id="next-at" class="efiling__hint"></p>
+        <ul id="observed-rows"></ul><p id="observation-note" class="efiling__hint"></p>
+      </div>
+    </details>
+  </section>
+  <section aria-labelledby="receipt-title">
+    <div class="efiling__step"><span aria-hidden="true">03</span><h2 id="receipt-title">Sačuvajte potvrdu</h2></div>
+    <p class="efiling__hint">Preuzmite službenu potvrdu pa je priložite prijavi.</p>
+    <button type="button" id="open-confirmation" class="efiling__quiet">Priloži potvrdu u Altoriji <span aria-hidden="true">↗</span></button>
+  </section>
+  <details class="efiling__other">
+    <summary>Drugi portali</summary>
+    <button type="button" id="open-hzmo" class="efiling__quiet">HZMO LANA <span aria-hidden="true">↗</span></button>
+    <button type="button" id="open-hzzo" class="efiling__quiet">HZZO e-Zdravstveno <span aria-hidden="true">↗</span></button>
+    <p class="efiling__hint">Uvoz i čitanje HZMO/HZZO obrazaca nisu dio ovog izdanja.</p>
+  </details>
+</main>
+<footer><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m12 3 8 3v5c0 5-4 8-8 10-4-2-8-5-8-10V6Z"/><path d="m8 12 3 3 5-6"/></svg><span>Potpis i konačnu predaju potvrđujete na ePoreznoj.</span></footer>
+</body>
+</html>

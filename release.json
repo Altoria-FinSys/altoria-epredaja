@@ -1,0 +1,32 @@
+{
+  "version": "0.3.0",
+  "manifest_version": 3,
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "package_bytes": 100451,
+  "package_sha256": "970c5a8cbae0a1d170c584789b665e2aae57eab914b43eeb1b6f74e9d91071f6",
+  "files": {
+    "README.md": "2ea6b792af5d7b01874ca5e0f287c247369f8a24fb748e9c24d5b5a03e3d66e5",
+    "core.js": "95d4a1899daee0fa7e4daa96eeab00d11da59fec9f4b821a671f03b61f7f375a",
+    "manifest.json": "f8abc52dd21cf3a04b0d8ba37c92964c3da42f3b5f4881a1f0b209906a4b8c68",
+    "panel.css": "a3ef8a798085de4cf02b661277f3048e74819c639faf77f0efc57ca0cec5d556",
+    "panel.html": "ad38e5ca03c8f71e6595793ad6e07497558938e884279f5b9bb41108d2b220fb",
+    "panel.js": "d610a78054d8ed5321f2a9099919b7af8788e0781e2ce8a5096ef30110f3fd93",
+    "probes.js": "8b4fc55c6c5a05cfeed9621e74946d4bf8755546fc509811695bc81878a37f28",
+    "worker.js": "b242ccc21415713e4659e219ac7f173e7ba4d0ff7e8c92d457adba576b06f3d2",
+    "icons/altoria-16.png": "b7ce5a0c6606895434884a773e7c5e9c2e7b95348413299e41335559865b15ea",
+    "icons/altoria-32.png": "67b623431432c208bb0ca323a8f91bb0584ec7824813ac54908f1460367a0368",
+    "icons/altoria-48.png": "58701dc0d732f01014f000d26b2dad1f7fff8bb10d03c26d817d9027f4555bfd",
+    "icons/altoria-128.png": "7a15f09a7a9085e00414c13781e9ae83c0b2b5f4286a33eb25c6fefb74b96a2e",
+    "fonts/outfit-700.woff": "cee34f4892ea9e458a9d242c604cd7fa9dcb6aef153b4a5bad642cc04d185476",
+    "fonts/OFL.txt": "e2a6bbb2589b85bac1690ec8f220b22a9c3af9bfda56df6391f7ab491c7a039f"
+  },
+  "source_revision": "2a048b1cbb002637364f05d194bef5f285138a4d",
+  "prepared_utc": "2026-12-02T06:39:18.783008+00:00",
+  "contains_accounting_server_source": false,
+  "contains_customer_data": false,
+  "contains_runtime_credentials": false
+}
