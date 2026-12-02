@@ -40,3 +40,10 @@ Nema trajnih host dopuštenja, pristupa kolačićima, lozinkama, PIN-u, certifik
 ## Vaš izbor i kontakt
 
 XML možete preuzeti i predati samostalno. Ako ne pokrenete dodatak i niste prijavljeni na portal, dodatak ne pristupa portalu. Za pitanja o obradi podataka ili ostvarivanju prava javite se na info@altoria.hr. Brisanje lokalnih podataka dodatka ne briše računovodstvene dokumente i revizijske dokaze koji se moraju čuvati u Altoriji.
+
+
+## Ograničena uporaba podataka
+
+Podatke koje obrađuje Altoria ePredaja koristimo u skladu s odredbama ograničene uporabe (Limited Use) [Pravila o korisničkim podacima Chrome Web Storea](https://developer.chrome.com/docs/webstore/program-policies/policies): samo za opisanu funkciju dodatka i njezino sigurno izvođenje. Ne koriste se za oglašavanje, prodaju podataka ili učenje AI modela.
+
+Na korisnikov zahtjev provjerava se i adresa (URL) trenutačne podržane kartice radi provjere izvora i sigurnog nastavka. Dodatak nema pristup općoj povijesti pregledavanja niti je prikuplja. Uvid ostaje ograničen na podržanu karticu koju korisnik odabere.
