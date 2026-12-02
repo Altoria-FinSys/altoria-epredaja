@@ -2,6 +2,8 @@
 
 PDV i PDV-S: od pripremljenog obrasca do sačuvane službene potvrde, u tri jasna koraka.
 
+![Altoria ePredaja — tri koraka uz demonstracijske podatke](store/store-screenshot-1280x800.png)
+
 1. **Priprema u Altoriji.** Odaberite tvrtku i razdoblje, pregledajte iznose i zapreke.
 2. **Prijenos u ePoreznu.** Dodatak provjerava tvrtku, OIB, razdoblje i izvornu datoteku. Vi dovršavate službenu prijavu, pregled i potpis.
 3. **Potvrda u Altoriji.** Sačuvajte službenu potvrdu zaprimanja uz prijavu.
